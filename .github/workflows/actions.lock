@@ -9,7 +9,7 @@ workflows:
         - 'pnpm/action-setup@v6.1.1'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v7.0.1'
-        - 'jdx/arbitre@v3.0.0'
+        - 'jdx/arbitre@v3.1.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -26,9 +26,9 @@ dependencies:
         commit: 'sha1-2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2'
         owner_id: 9919
         repo_id: 259445878
-    'jdx/arbitre@v3.0.0':
-        ref: 'v3.0.0'
-        commit: 'sha1-89e2bcc95c89e7d4509061a19636c436f808a726'
+    'jdx/arbitre@v3.1.0':
+        ref: 'v3.1.0'
+        commit: 'sha1-e96132ce6c8d7f0053b56b652f86d8b5ae3e8ef5'
         owner_id: 216188
         repo_id: 1404951382
         uses:
