@@ -3,7 +3,7 @@ title: "AIありきのエンジニアの仕事 〜2027年の自分に向けた20
 emoji: "📝"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["ai", "engineering", "ポエム"]
-published: false
+published: true
 ---
 
 ## はじめに
